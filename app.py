@@ -10,7 +10,7 @@ def summarize_file(file):
         text = f.read()
     prompt = f"لخص النص التالي في نقاط بسيطة:\n {text}"
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-2.0-flash",
         contents=prompt,
         config=types.GenerateContentConfig(
             system_instruction="انت قارىء ملفات و نصوص طويلة"
